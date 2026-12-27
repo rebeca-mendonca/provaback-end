@@ -27,7 +27,7 @@ provaback-end/
 ├── db.sqlite3
 ├── manage.py
 ├── README.md
-└── requirements.txt
+└── requirements.txt```
 
 Modelo de dados
 O banco já está configurado com SQLite3 (db.sqlite3) e segue o MER com 4 tabelas:
