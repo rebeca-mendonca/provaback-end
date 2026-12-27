@@ -62,7 +62,7 @@ class Projeto(models.Model):
     valor = models.DecimalField(max_digits=12, decimal_places=2)
     qtd_membros = models.IntegerField(default=0) #regra de negocio diz pra atualizar baseado na quantidade de colaboradores na equipe (* ainda nao sei fazer)
 
-    equipe = models.ManyToManyField(Colaborador, related_name= 'projetos', blank=True, null=True )
+    equipe = models.ManyToManyField(Colaborador, related_name= 'projetos', blank=True) #pode ser vazio
 
     class Meta:
         db_table = "tb_projetos"
